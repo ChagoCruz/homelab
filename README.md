@@ -18,7 +18,7 @@ This repository documents their configurations, architecture, operations, and on
 |---|---|---|
 | Ed | HP Z4 G4 | Compute and application server |
 | Edd | HP ProDesk 600 G4 Mini | Media server |
-| Eddy | MacBook Pro (2012) | Virtualization and security lab |
+| Eddy | HP ProDesk 600 G4 Mini  | Virtualization and security lab |
 | Rolf | Raspberry Pi | Network-attached storage |
 
 ## Services
