@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.kdbx
+id_rsa
+id_ed25519
+
+# Database files and backups
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+*.bak
+backups/
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store
