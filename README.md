@@ -11,11 +11,6 @@ Together, they form my personal homelab — an ever-evolving environment for sel
 
 This repository documents their configurations, architecture, operations, and ongoing adventures.
 
-# Homelab
-
-A personal self-hosted infrastructure environment for software development, cybersecurity experimentation, media hosting, data storage, and automation.
-
-This repository serves as the central source of documentation, infrastructure configuration, and operational tooling for my homelab.
 
 ## Infrastructure
 
