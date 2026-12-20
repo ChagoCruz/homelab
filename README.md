@@ -1,17 +1,15 @@
 # Homelab
 
-A personal self-hosted infrastructure environment for software development, cybersecurity experimentation, media hosting, data storage, and automation.
+May I introduce you to Ed, Edd, Eddy, and Rolf — four machines, each with their own personality and responsibilities, working together to keep my digital cul-de-sac running.
 
-This repository serves as the central source of documentation, infrastructure configuration, and operational tooling for my homelab.
+- **Ed — The Muscle:** An HP Z4 G4 workstation responsible for the heavy lifting, application hosting, databases, and AI workloads.
+- **Edd (Double D) — The Brains:** An HP ProDesk Mini that keeps services organized and running, including my self-hosted media infrastructure.
+- **Eddy — The Schemer:** A repurposed 2012 MacBook Pro running Proxmox, where I experiment with virtualization, cybersecurity, and questionable technical ideas.
+- **Rolf — The Keeper of the Shed:** A Raspberry Pi-powered NAS responsible for storing and sharing data. Everything has its place in Rolf's shed.
 
-## Infrastructure
+Together, they form my personal homelab — an ever-evolving environment for self-hosting, software development, infrastructure automation, and cybersecurity experimentation.
 
-| Host | Hardware | Role |
-|---|---|---|
-| Ed | HP Z4 G4 | Compute and application server |
-| Edd | HP ProDesk 600 G4 Mini | Media server |
-| Eddy | HP ProDesk 600 G4 Mini | Virtualization and security lab |
-| Rolf | Raspberry Pi | Network-attached storage |
+This repository documents their configurations, architecture, operations, and ongoing adventures.
 
 ## Services
 
