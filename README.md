@@ -11,6 +11,21 @@ Together, they form my personal homelab — an ever-evolving environment for sel
 
 This repository documents their configurations, architecture, operations, and ongoing adventures.
 
+# Homelab
+
+A personal self-hosted infrastructure environment for software development, cybersecurity experimentation, media hosting, data storage, and automation.
+
+This repository serves as the central source of documentation, infrastructure configuration, and operational tooling for my homelab.
+
+## Infrastructure
+
+| Host | Hardware | Role |
+|---|---|---|
+| Ed | HP Z4 G4 | Compute and application server |
+| Edd | HP ProDesk 600 G4 Mini | Media server |
+| Eddy | MacBook Pro (2012) | Virtualization and security lab |
+| Rolf | Raspberry Pi | Network-attached storage |
+
 ## Services
 
 - LifeTracker — Personal data tracking and analytics
