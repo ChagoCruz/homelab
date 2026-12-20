@@ -4,7 +4,7 @@ May I introduce you to Ed, Edd, Eddy, and Rolf — four machines, each with thei
 
 - **Ed — The Muscle:** An HP Z4 G4 workstation responsible for the heavy lifting, application hosting, databases, and AI workloads.
 - **Edd (Double D) — The Brains:** An HP ProDesk Mini that keeps services organized and running, including my self-hosted media infrastructure.
-- **Eddy — The Schemer:** A repurposed 2012 MacBook Pro running Proxmox, where I experiment with virtualization, cybersecurity, and questionable technical ideas.
+- **Eddy — The Schemer:** A repurposed HP ProDesk Mini running Proxmox, where I experiment with virtualization, cybersecurity, and questionable technical ideas.
 - **Rolf — The Keeper of the Shed:** A Raspberry Pi-powered NAS responsible for storing and sharing data. Everything has its place in Rolf's shed.
 
 Together, they form my personal homelab — an ever-evolving environment for self-hosting, software development, infrastructure automation, and cybersecurity experimentation.
