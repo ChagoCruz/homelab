@@ -18,7 +18,7 @@ This repository serves as the central source of documentation, infrastructure co
 - LifeTracker — Personal data tracking and analytics
 - Bills Portal — Household expense and payment management
 - Jellyfin — Self-hosted media streaming
-- slskd — Music sharing
+- slskd — Media sharing
 - PostgreSQL — Database infrastructure
 - Proxmox VE — Virtualization
 - Tailscale — Secure remote access
