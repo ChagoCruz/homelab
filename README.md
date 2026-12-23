@@ -32,6 +32,30 @@ This repository documents their configurations, architecture, operations, and on
 - Tailscale — Secure remote access
 - NAS — Centralized network storage
 
+## Backup and Disaster Recovery
+
+Critical application data is backed up nightly from Ed to a dedicated internal backup drive and replicated to Rolf over Tailscale using restricted SSH keys and rsync.
+
+The backup infrastructure includes:
+
+- PostgreSQL database dumps and global role definitions
+- LifeTracker-generated assets and life fingerprints
+- Bills Portal uploaded attachments
+- Application environment and deployment configurations
+- SHA-256 integrity verification
+- Backup freshness and retention checks
+- Mount point and disk UUID validation
+- Automated nightly scheduling through cron
+
+| Backup Location | Storage | Retention |
+|---|---|---|
+| Ed | Dedicated 1 TB internal HDD | 30 days |
+| Rolf | Dedicated 1 TB NAS backup HDD | 90 days |
+
+Database and application file recovery procedures have been successfully tested using isolated recovery environments.
+
+See [Backup and Disaster Recovery](docs/backups.md) for implementation details and recovery procedures.
+
 ## Technologies
 
 - Linux
@@ -56,7 +80,7 @@ This repository documents their configurations, architecture, operations, and on
 - [ ] Create network topology diagram
 - [ ] Document storage and network shares
 - [ ] Centralize infrastructure configurations
-- [ ] Automate backups and recovery
+- [x] Automate backups and recovery
 - [ ] Implement centralized monitoring and logging
 - [ ] Implement infrastructure provisioning with Ansible
 - [ ] Establish an isolated cybersecurity lab environment
